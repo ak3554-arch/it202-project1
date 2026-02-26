@@ -1,0 +1,70 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #eee;
+    margin: 0;
+}
+
+.container {
+    width: 420px;
+    margin: 60px auto;
+    background: white;
+    padding: 20px;
+    border: 1px solid #ccc;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+label {
+    display: block;
+    margin-top: 12px;
+    font-weight: bold;
+}
+
+/* Targeted styling so checkboxes don't break */
+input[type="text"], 
+input[type="password"], 
+select {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    box-sizing: border-box; /* Prevents padding from adding to width */
+}
+
+.checkLine {
+    display: flex;
+    align-items: center;
+    margin-top: 12px;
+    font-weight: normal;
+}
+
+.checkLine input {
+    width: auto;
+    margin-right: 10px;
+}
+
+.btnRow {
+    margin-top: 16px;
+    display: flex;
+    gap: 10px;
+}
+
+.btnRow input {
+    width: 50%;
+    cursor: pointer;
+}
+
+.pwBox {
+    position: relative;
+}
+
+#pwIcon {
+    position: absolute;
+    right: 10px;
+    top: 12px;
+    cursor: pointer;
+    user-select: none;
+}
+
+.invalid {
+    border: 2px solid red;
+    background: #ffecec;
+}

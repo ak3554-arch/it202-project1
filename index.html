@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Luxe Living Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Luxe Living (LL)</h2>
+    <h3>Designer Login</h3>
+
+    <form id="loginForm">
+        <label for="firstName">First Name:</label>
+        <input type="text" id="firstName" name="firstName">
+
+        <label for="lastName">Last Name:</label>
+        <input type="text" id="lastName" name="lastName">
+
+        <label for="phone">Phone + Ext:</label>
+        <input type="text" id="phone" name="phone" placeholder="123-456-7890 x123">
+
+        <label for="designerId">Designer ID (3 digits):</label>
+        <input type="text" id="designerId" name="designerId" placeholder="123">
+
+        <label for="email">Email:</label>
+        <input type="text" id="email" name="email" placeholder="name@site.com">
+
+        <label for="password">Password:</label>
+        <div class="pwBox">
+            <input type="password" id="password" name="password">
+            <span id="pwIcon">👁</span>
+        </div>
+
+        <label class="checkLine">
+            <input type="checkbox" id="confirmEmail" name="confirmEmail">
+            Email confirmation needed
+        </label>
+
+        <label for="transaction">Transaction:</label>
+        <select id="transaction" name="transaction">
+            <option value="">Select One</option>
+            <option>Search A Designer's Accounts</option>
+            <option>Book a Clients Design Project</option>
+            <option>Cancel A Clients Design Project</option>
+            <option>Design Services Specs</option>
+            <option>Request Additional Design Specs</option>
+            <option>Create A New Client Account</option>
+        </select>
+
+        <div class="btnRow">
+            <input type="button" value="Submit" id="submitBtn">
+            <input type="reset" value="Reset">
+        </div>
+    </form>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
